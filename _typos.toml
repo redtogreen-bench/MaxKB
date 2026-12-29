@@ -1,0 +1,3 @@
+[default.extend-words]
+# LogicFlow's built-in `isHitable` property
+Hitable = "Hitable"
