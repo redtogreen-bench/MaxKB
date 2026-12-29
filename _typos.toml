@@ -1,0 +1,3 @@
+[default.extend-words]
+# `isHitable` is a property of LogicFlow's edge model, so it must keep its spelling.
+Hitable = "Hitable"
