@@ -1,0 +1,3 @@
+# `isHitable` is a property of LogicFlow's edge model API.
+[default.extend-identifiers]
+isHitable = "isHitable"
